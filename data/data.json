@@ -1,0 +1,25 @@
+{
+  "leads": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "John@example.com",
+      "source": "instagram",
+      "score": 2
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "Jane@example.com",
+      "source": "facebook",
+      "score": 5
+    },
+    {
+      "id": 3,
+      "name": "Alice Johnson",
+      "email": "Alice@example.com",
+      "source": "google",
+      "score": 3
+    }
+  ]
+}
